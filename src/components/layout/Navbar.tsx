@@ -171,7 +171,7 @@ const Navbar = () => {
 
       <Drawer isOpen={menu.isOpen} onClose={menu.onClose} placement="left" size="xs">
         <DrawerOverlay />
-        <DrawerContent>
+        <DrawerContent borderRight="1px solid" borderColor="line">
           <DrawerCloseButton top={4} borderRadius={0} />
           <DrawerBody px={6} py={6}>
             <Logo />

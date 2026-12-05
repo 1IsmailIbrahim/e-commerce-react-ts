@@ -9,7 +9,7 @@ interface Props {
 }
 
 const EmptyState = ({ title, text, icon, action }: Props) => (
-  <Flex direction="column" align="center" textAlign="center" py={{ base: 16, md: 24 }} px={5}>
+  <Flex direction="column" align="center" justify="center" textAlign="center" w="full" py={{ base: 16, md: 24 }} px={5}>
     {icon && (
       <Flex boxSize={14} align="center" justify="center" bg="surface" color="muted" mb={6} fontSize="22px">
         {icon}

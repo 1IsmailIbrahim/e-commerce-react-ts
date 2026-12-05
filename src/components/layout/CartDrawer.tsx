@@ -40,14 +40,14 @@ const CartDrawer = () => {
   return (
     <Drawer isOpen={open} onClose={close} placement="right" size="sm">
       <DrawerOverlay />
-      <DrawerContent>
+      <DrawerContent borderLeft="1px solid" borderColor="line">
         <DrawerCloseButton top={5} right={5} borderRadius={0} />
         <DrawerHeader borderBottom="1px solid" borderColor="line" py={5} px={6} fontSize="md" fontWeight={600}>
           Your bag {count > 0 && <Text as="span" color="muted" fontWeight={400}>({count})</Text>}
         </DrawerHeader>
 
         {items.length === 0 ? (
-          <DrawerBody display="flex" alignItems="center">
+          <DrawerBody display="flex" alignItems="center" justifyContent="center">
             <EmptyState
               icon={<FiShoppingBag />}
               title="Your bag is empty"
